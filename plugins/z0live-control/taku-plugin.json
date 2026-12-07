@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "app.zer0.z0live-control",
+  "name": "z0live Control",
+  "version": "1.0.0",
+  "type": "tool-provider",
+  "description": "Voice-first phone tasks on Taku background screens with a screen-owner pre-check and taku-mirror previews.",
+  "author": "kvnloo",
+  "license": "Apache-2.0",
+  "minHostVersion": "1.0.0",
+  "targets": [],
+  "capabilities": ["tools", "displays.status"],
+  "permissions": [],
+  "ui": [],
+  "settings": [],
+  "hooks": [],
+  "runtime": "agent",
+  "mcp": {"command": "/system/bin/sh", "args": ["server.sh"], "env": {}},
+  "skills": ["skills/z0live-control/SKILL.md"],
+  "healthcheck": {"timeoutMs": 5000}
+}

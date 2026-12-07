@@ -1,0 +1,24 @@
+{
+  "name": "z0live-control",
+  "version": "1.0.0",
+  "description": "Voice-first phone tasks for z0live: check that display 0 stays with the person, start z0live, and find live taku-mirror previews for Ripple and Elements.",
+  "author": {
+    "name": "kvnloo"
+  },
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "z0live Control",
+    "shortDescription": "Voice tasks on background screens, never display 0"
+  },
+  "taku": {
+    "capabilities": [
+      "read display ids and the app in front on display 0",
+      "read whether z0live is installed and the default assistant",
+      "start a z0live voice call on request",
+      "list taku-mirror background screens and preview URLs"
+    ],
+    "permissions": []
+  }
+}
